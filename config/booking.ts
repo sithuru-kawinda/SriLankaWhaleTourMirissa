@@ -10,7 +10,7 @@
  * Never put the Gmail app password in this file: everything here is sent to the browser.
  */
 export const bookingConfig = {
-  whatsappNumber: "94715278310",
+  whatsappNumber: "94705022251",
   ownerEmail: "whaletourmirissa@gmail.com",
 };
 
